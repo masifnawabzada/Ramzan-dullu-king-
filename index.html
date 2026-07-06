@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Ramzan Dullu</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#031b03;
+    font-family:Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+/* Animated Green Background */
+body::before{
+    content:"";
+    position:absolute;
+    width:200%;
+    height:200%;
+    background:
+    repeating-linear-gradient(
+        90deg,
+        rgba(0,255,0,.18) 0px,
+        rgba(0,255,0,.18) 2px,
+        transparent 2px,
+        transparent 50px
+    ),
+    repeating-linear-gradient(
+        0deg,
+        rgba(0,255,0,.10) 0px,
+        rgba(0,255,0,.10) 2px,
+        transparent 2px,
+        transparent 50px
+    );
+    animation:move 10s linear infinite;
+}
+
+@keyframes move{
+    from{transform:translateY(0);}
+    to{transform:translateY(-50px);}
+}
+
+.card{
+    position:relative;
+    z-index:10;
+    width:750px;
+    background:rgba(0,0,0,.75);
+    border:2px solid #00ff66;
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 0 40px #00ff66;
+}
+
+h1{
+    font-family:'Orbitron',sans-serif;
+    color:#00ff66;
+    font-size:42px;
+    text-shadow:0 0 20px #00ff66;
+}
+
+h2{
+    color:#7dff7d;
+    margin:15px 0;
+    font-size:28px;
+}
+
+.info{
+    color:#fff;
+    font-size:22px;
+    margin:12px;
+}
+
+.whatsapp{
+    color:#00ff66;
+    font-size:24px;
+    font-weight:bold;
+    margin-top:25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>MUHAMMAD RAMZAN DULLU</h1>
+
+<h2>Social Media Marketing Specialist</h2>
+
+<div class="info">💻 Digital Marketing Expert</div>
+
+<div class="info">🚀 Experience: 2 Years</div>
+
+<div class="whatsapp">
+📱 WhatsApp: 03417347363
+</div>
+
+</div>
+
+</body>
+</html>
